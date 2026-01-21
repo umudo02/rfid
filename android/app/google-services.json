@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "104588263991",
+    "project_id": "rfid-9d7b5",
+    "storage_bucket": "rfid-9d7b5.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104588263991:android:abcdef123456",
+        "android_client_info": {
+          "package_name": "com.rfidapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDummy_Key"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
